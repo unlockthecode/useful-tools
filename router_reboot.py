@@ -1,3 +1,18 @@
+#!/usr/bin/env python3
+"""
+router_reboot.py
+
+Automatically reboots a Huawei EG8145V5 ONT router on a fixed interval.
+
+Authenticates through the router's HTTP management interface (token-based
+login), issues the restart command, waits for the router to come back online,
+then repeats after a configurable cooldown. Passwords are prompted at runtime
+via getpass and never stored.
+
+Usage:
+    python router_reboot.py
+"""
+
 import base64
 import getpass
 import http.client
