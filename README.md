@@ -1,5 +1,12 @@
 # Useful Tools
 
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3.x-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python 3">
+  <img src="https://img.shields.io/badge/Dependencies-stdlib%20only-success?style=flat-square" alt="Standard library only">
+  <img src="https://img.shields.io/badge/Interface-CLI-informational?style=flat-square" alt="Command-line tools">
+  <img src="https://img.shields.io/badge/License-MIT-blue?style=flat-square" alt="License: MIT">
+</p>
+
 A small collection of practical command-line scripts I use for day-to-day file management and home-network administration. Each tool is standalone, dependency-light, and built to solve a real annoyance rather than a hypothetical one.
 
 | Tool | Purpose | Language |
